@@ -1,0 +1,106 @@
+/* General Page Layout */
+body {
+    background-color: #ffe6ea; /* Soft Pink Background */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden; /* Prevents scrollbars when the NO button runs away */
+}
+
+.container {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* GIF Styling */
+#cat-gif {
+    width: 230px;
+    height: auto;
+    border-radius: 15px;
+    transition: opacity 0.2s ease;
+    margin-bottom: 20px;
+}
+
+/* Question Text */
+h1 {
+    color: #ff4d6d;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+}
+
+/* Button Container and Styling */
+.buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    min-height: 100px;
+}
+
+button {
+    padding: 15px 35px;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+#yes-btn {
+    background-color: #4cd137;
+    color: white;
+}
+
+#no-btn {
+    background-color: #ff4d6d;
+    color: white;
+    position: relative; /* Allows it to move around */
+}
+
+/* Tease Toast (The message that pops down) */
+.tease-toast {
+    position: fixed;
+    top: -80px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #ff4d6d;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+    transition: top 0.5s ease-in-out;
+    z-index: 1000;
+}
+
+.tease-toast.show {
+    top: 40px;
+}
+
+/* Music Toggle Button */
+.music-toggle {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: white;
+    color: #ff4d6d;
+    border: 2px solid #ff4d6d;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
